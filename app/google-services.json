@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1060514609358",
+    "project_id": "turismochiriqui-2d814",
+    "storage_bucket": "turismochiriqui-2d814.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1060514609358:android:bfae944529e510a3d5389f",
+        "android_client_info": {
+          "package_name": "com.example.turismochiriqui"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI29EBH7Sk4COAG00PvfQo-W2FP1_R3xo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

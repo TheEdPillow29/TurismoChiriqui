@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvReservaEstado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estado: pendiente_pago"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#D32F2F"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:id="@+id/tvReservaFechaTour"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fecha del Tour: Pendiente"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvReservaCantidad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Personas: 1"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvReservaPrecio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total: $0.00"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:textColor="#2E7D32"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- 🌟 Botón de Pagar / Subir Comprobante -->
+        <Button
+            android:id="@+id/btnPagarReserva"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pagar y Enviar Comprobante"
+            android:backgroundTint="#2E7D32"
+            android:textColor="@android:color/white"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

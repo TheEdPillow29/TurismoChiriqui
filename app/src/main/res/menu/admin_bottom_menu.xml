@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_proveedores"
+        android:icon="@android:drawable/ic_menu_my_calendar"
+        android:title="Proveedores" />
+
+    <item
+        android:id="@+id/nav_actividades"
+        android:icon="@android:drawable/ic_menu_mapmode"
+        android:title="Actividades" />
+
+    <item
+        android:id="@+id/nav_servicios"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Servicios" />
+
+    <item
+        android:id="@+id/nav_reservas"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Reservas" />
+
+    <item
+        android:id="@+id/nav_promociones"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Promociones" />
+</menu>
